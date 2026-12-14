@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "hive",
+      "runtimeExecutable": "venv/bin/python",
+      "runtimeArgs": ["app.py", "--port", "5000"],
+      "port": 5000
+    },
+    {
+      "name": "hive-demo",
+      "runtimeExecutable": "venv/bin/python",
+      "runtimeArgs": ["app.py", "--demo", "--port", "5050"],
+      "port": 5050
+    }
+  ]
+}
